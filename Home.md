@@ -79,7 +79,7 @@ Workshop materials will continue to be updated, and lessons used in the class wi
    - [OpenRefine for data cleaning](http://www.datacarpentry.org/OpenRefine-ecology/)
 
 **Introduction to R for data analysis and visualization**  
-   - [R lesson](http://tracykteal.github.io/http://www.datacarpentry.org/R-ecology/)
+   - [R lesson](http://www.datacarpentry.org/R-ecology/)
 
 **SQL**
    - [SQL lesson](http://www.datacarpentry.org/sql-ecology/)
