@@ -67,6 +67,8 @@ the participants for the workshop, please fill out a brief pre-workshop survey b
 
 You will also receive a post-workshop survey after the workshop so you can provide feedback and help us gauge the effectiveness of the materials. 
 
+[Post-workshop survey](http://ucbpsych.qualtrics.com/SE/?SID=SV_08So9aZMAiSjMl7)
+
 
 
 ## <a name="materials"></a>Workshop Materials 
